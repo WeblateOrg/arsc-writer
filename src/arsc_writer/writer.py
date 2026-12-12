@@ -133,7 +133,7 @@ def android_text(value: str, *, markup: bool = False) -> Text:  # ruff: ignore[c
             or the text contains a NUL character.
         lxml.etree.XMLSyntaxError: The XML fragment is malformed in markup mode.
 
-    """  # ruff: ignore[docstring-extraneous-exception]
+    """  # ruff: ignore[extraneous-docstring-exception]
     _validate_no_nul(value)
     output: list[str] = []
     spans: list[tuple[str, int, int]] = []
